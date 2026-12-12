@@ -289,3 +289,6 @@ input::placeholder,textarea::placeholder{color:#8291a6}
  .home-posts-section{padding:34px 14px 55px!important}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Compact navbar logo: replaces the old SK text mark without changing header layout */
+.site-header .brand img.brand-logo{display:block;width:43px;height:43px;flex:0 0 43px;object-fit:contain;border:0!important;border-radius:9px;transform:none!important;background:transparent!important;box-shadow:none!important;padding:0}
